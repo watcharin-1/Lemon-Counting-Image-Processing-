@@ -1,0 +1,11 @@
+# generated output
+results/
+__pycache__/
+*.pyc
+
+# keep personal files and sample photos out of the repo
+*.pdf
+*.docx
+*.jpg
+*.jpeg
+*.png
